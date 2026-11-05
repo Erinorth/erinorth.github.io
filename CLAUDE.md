@@ -27,6 +27,7 @@ Known apps at the time of writing (not exhaustive):
 | WishPause | `wishpause_` |
 | PetSym | `petsym_` |
 | JointCast | `jointcast_` |
+| HeroSprout (also has `herosprout_terms.html`, used for the Play trader declaration) | `herosprout_` |
 | GrowthDesk (YouTube marketing tool, not a mobile app; home + privacy + terms only) | `growthdesk` (`growthdesk.html`, `growthdesk_privacy.html`, `growthdesk_terms.html`) |
 
 When adding a new app, **update this table** with the new app name and file prefix.
@@ -43,7 +44,10 @@ All files for an app share the same prefix (snake_case): `<app_prefix>_privacy.h
 - **Responsive**: Mobile-first CSS with a 768px breakpoint
 - **Form submissions**: Deletion request forms use `formsubmit.co` as the backend; no server-side code needed
 
-### Compliance Notes
+### `.well-known/assetlinks.json`
+Digital Asset Links for Android apps that use Credential Manager (Restore Credentials / passkeys) with RP ID `erinorth.github.io`. One entry per app package, listing the SHA-256 fingerprints of every signing cert (Play app signing key + upload key). `.nojekyll` at the repo root makes GitHub Pages serve the dot-folder.
+
+## Compliance Notes
 - Pages must satisfy both **Google Play** and **Apple App Store** requirements
 - Apps that collect health or sensitive data need explicit disclosures in their privacy policies — confirm with the developer what data types the app collects before writing the policy
 - Thai law compliance: reference **PDPA** (Personal Data Protection Act) for Thai-language sections
