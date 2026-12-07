@@ -110,24 +110,25 @@
     <div id="th-section" class="lang-section active">
       <header>
         <h1>นโยบายความเป็นส่วนตัว — WishPause</h1>
-        <p class="muted">วันที่อัพเดทล่าสุด: 24 มีนาคม 2569</p>
+        <p class="muted">วันที่อัพเดทล่าสุด: 7 ธันวาคม 2569</p>
       </header>
 
       <p>เราให้ความสำคัญกับความเป็นส่วนตัวของผู้ใช้บริการ นโยบายนี้อธิบายว่าแอป <strong>WishPause</strong> เก็บรวบรวม ใช้งาน และปกป้องข้อมูลส่วนบุคคลของคุณอย่างไร ตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA)</p>
+
+      <p>หากคุณใช้แอปโดย <strong>ไม่เข้าสู่ระบบ (โหมดผู้เยี่ยมชม)</strong> รายการของคุณจะอยู่ในอุปกรณ์ของคุณเท่านั้น และจะถูกย้ายเข้าบัญชีเมื่อคุณเข้าสู่ระบบ</p>
 
       <h2>1. ข้อมูลที่เราเก็บรวบรวม</h2>
 
       <h3>1.1 ข้อมูลที่คุณให้โดยตรง</h3>
       <ul>
-        <li>ชื่อและอีเมล (เมื่อสมัครใช้งานผ่าน Supabase Auth)</li>
+        <li>อีเมลและรหัสผู้ใช้ (User ID) เมื่อสมัครใช้งานหรือเข้าสู่ระบบ หากเข้าสู่ระบบด้วย Google หรือ Apple เราจะได้รับชื่อและอีเมลที่ผู้ให้บริการนั้นส่งให้ (Sign in with Apple เลือกซ่อนอีเมลได้)</li>
+        <li>ข้อความที่คุณส่งถึงเราทางอีเมล (เมื่อคุณติดต่อเรา)</li>
         <li>รายการ Wishlist: ชื่อสินค้า ราคา วันที่บันทึก วันหมดอายุ (created_at + 48 ชั่วโมง) และการตัดสินใจ (ซื้อ / ไม่ซื้อ)</li>
         <li>ความคิดเห็นและข้อเสนอแนะ (เมื่อติดต่อเรา)</li>
       </ul>
 
       <h3>1.2 ข้อมูลที่เก็บโดยอัตโนมัติ</h3>
       <ul>
-        <li><strong>ข้อมูลการใช้งาน:</strong> ฟีเจอร์ที่ใช้ เวลาที่ใช้งาน จำนวนรายการที่บันทึก</li>
-        <li><strong>ข้อมูลอุปกรณ์:</strong> ระบบปฏิบัติการ รุ่นอุปกรณ์</li>
       </ul>
 
       <h3>1.3 ข้อมูลที่ไม่เก็บ</h3>
@@ -149,6 +150,7 @@
       <p>เราไม่ขายข้อมูลส่วนบุคคลของคุณ เราใช้บริการต่อไปนี้:</p>
       <ul>
         <li><strong>Supabase</strong> — Backend และ Authentication (เก็บข้อมูลบัญชีและ Wishlist)</li>
+        <li><strong>Sign in with Apple</strong> — สำหรับการเข้าสู่ระบบด้วย Apple บน iOS (ตัวเลือก)</li>
         <li><strong>Google Play / Apple App Store</strong> — ข้อมูลการซื้อ In-App Purchase ถูกจัดการโดย App Store ภายใต้นโยบายของพวกเขา</li>
       </ul>
 
@@ -189,24 +191,25 @@
     <div id="en-section" class="lang-section">
       <header>
         <h1>Privacy Policy — WishPause</h1>
-        <p class="muted">Last Updated: March 24, 2026</p>
+        <p class="muted">Last Updated: December 7, 2026</p>
       </header>
 
       <p>We are committed to protecting your privacy. This policy explains how <strong>WishPause</strong> collects, uses, and safeguards your personal data in accordance with Thailand's Personal Data Protection Act (PDPA).</p>
+
+      <p>If you use the app <strong>without signing in (guest mode)</strong>, your list stays on your device only, and moves to your account when you sign in.</p>
 
       <h2>1. Information We Collect</h2>
 
       <h3>1.1 Information You Provide Directly</h3>
       <ul>
-        <li>Name and email (when signing up via Supabase Auth)</li>
+        <li>Email address and user ID when you sign up or sign in. If you sign in with Google or Apple, we receive the name and email that provider shares (Sign in with Apple lets you hide your email)</li>
+        <li>Messages you send us by email (when you contact us)</li>
         <li>Wishlist entries: item name, price, creation date, expiry date (created_at + 48 hours), and decision (bought / skipped)</li>
         <li>Comments and feedback (when contacting us)</li>
       </ul>
 
       <h3>1.2 Automatically Collected Information</h3>
       <ul>
-        <li><strong>Usage data:</strong> Features used, time spent, number of items added</li>
-        <li><strong>Device data:</strong> Operating system, device model</li>
       </ul>
 
       <h3>1.3 Data We Do Not Collect</h3>
@@ -228,6 +231,7 @@
       <p>We do not sell your personal data. We use the following services:</p>
       <ul>
         <li><strong>Supabase</strong> — Backend and Authentication (stores account and wishlist data)</li>
+        <li><strong>Sign in with Apple</strong> — for signing in with Apple on iOS (optional)</li>
         <li><strong>Google Play / Apple App Store</strong> — In-App Purchase data is managed by the respective app stores under their own policies</li>
       </ul>
 
