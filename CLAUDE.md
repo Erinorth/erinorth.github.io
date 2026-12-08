@@ -28,7 +28,7 @@ Known apps at the time of writing (not exhaustive):
 | PetSym | `petsym_` |
 | JointCast | `jointcast_` |
 | HeroSprout (also has `herosprout_terms.html`, used for the Play trader declaration) | `herosprout_` |
-| Hearthraid | `hearthraid_` |
+| HearthRaid | `hearthraid_` |
 | GrowthDesk (YouTube marketing tool, not a mobile app; home + privacy + terms only) | `growthdesk` (`growthdesk.html`, `growthdesk_privacy.html`, `growthdesk_terms.html`) |
 
 When adding a new app, **update this table** with the new app name and file prefix.
