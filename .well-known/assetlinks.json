@@ -218,5 +218,15 @@
         "29:D4:B0:66:65:9A:BA:C1:BF:85:23:E7:24:56:D7:E5:9C:F8:FA:97:5A:A4:30:00:38:88:ED:A1:D3:56:27:FE"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.hearthraid",
+      "sha256_cert_fingerprints": [
+        "AA:0A:D5:B6:DF:9F:75:6B:CA:13:F4:B3:61:16:47:4D:68:DC:FD:E6:72:FB:9B:29:6D:62:00:52:C0:7E:9A:8F"
+      ]
+    }
   }
 ]
