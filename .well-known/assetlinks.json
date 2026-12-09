@@ -18,5 +18,205 @@
         "CA:16:5B:66:FF:D6:FD:A9:7E:84:D8:05:7F:87:6D:4E:0A:9A:6B:FE:52:A8:9B:AB:52:72:61:94:34:D1:5A:A2"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.carecheck.app",
+      "sha256_cert_fingerprints": [
+        "65:86:8E:BB:1E:E8:EF:4F:77:EA:68:AB:3F:46:F0:D2:A8:C1:85:D7:80:06:44:AB:15:A8:E5:65:59:FC:FE:47"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.debtdone",
+      "sha256_cert_fingerprints": [
+        "77:75:F3:BD:CB:C9:11:DB:FD:E5:30:EA:8B:B5:E3:0A:A2:53:D2:89:85:5C:9E:AE:34:C1:F7:84:F6:4B:80:B0"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.jointcast",
+      "sha256_cert_fingerprints": [
+        "08:DC:55:FE:90:F3:1E:FF:B7:69:5E:00:48:82:5C:CE:43:E2:C1:9C:A2:5B:12:DD:40:DD:92:57:EE:5A:D7:95"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.mealrecovery",
+      "sha256_cert_fingerprints": [
+        "96:DB:11:99:33:02:B3:46:C3:4C:66:B0:9B:29:84:4F:7C:8E:2D:0D:34:6E:59:0E:E2:05:0F:4C:73:C4:2F:92"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.netday",
+      "sha256_cert_fingerprints": [
+        "4F:12:64:C2:D8:25:5F:F9:99:26:08:3C:1B:9D:15:37:DB:A1:F9:10:02:35:D3:A6:17:C0:7F:55:7A:7E:88:43"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.nightlog",
+      "sha256_cert_fingerprints": [
+        "5C:CC:F1:D8:22:FB:39:DE:B8:55:66:A4:56:69:2A:6C:4A:22:4B:32:D7:74:4C:FF:86:7F:19:D9:8E:4A:66:52"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.petdose",
+      "sha256_cert_fingerprints": [
+        "67:46:67:99:17:F6:97:47:77:85:DB:B8:ED:DE:09:85:B3:D1:12:5B:FC:83:D1:F9:13:9B:A0:16:73:45:10:92"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.plantscore",
+      "sha256_cert_fingerprints": [
+        "2D:9A:F8:C9:05:2A:B7:A9:F0:94:E7:D8:98:BC:0F:79:61:BD:8D:F7:F1:C9:F0:02:4A:08:80:F4:9E:39:35:E1"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.subsnap",
+      "sha256_cert_fingerprints": [
+        "E2:02:34:E9:AC:07:94:F4:AE:DF:67:C1:DF:38:0B:DE:69:51:6F:85:0D:2D:47:19:8E:0A:9A:CF:35:74:5D:15"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.tapelog",
+      "sha256_cert_fingerprints": [
+        "C1:D6:6A:55:0C:43:B5:7C:89:B5:89:C0:86:83:F6:34:F2:45:77:C9:C4:C9:E9:89:D4:4A:57:B8:55:6A:97:52"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.condoquiet",
+      "sha256_cert_fingerprints": [
+        "1F:2D:5D:71:19:B9:9A:60:A1:1D:5C:E0:92:12:AF:EE:72:93:E8:01:1A:AC:22:C0:77:73:4A:CC:2C:8C:C2:CA"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.dawnlux",
+      "sha256_cert_fingerprints": [
+        "3A:ED:D2:BC:58:A1:3A:03:C3:AE:2B:D5:B6:35:A6:31:5E:6B:B5:D4:DE:93:6C:A2:9C:53:73:E1:93:EA:4B:3E"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.fairload",
+      "sha256_cert_fingerprints": [
+        "A8:98:F8:47:CD:13:F5:BE:7B:FD:F3:09:F3:29:76:85:8D:0F:FB:3E:36:18:48:59:2A:B8:F3:CA:F5:99:02:BE"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.fastpure.app",
+      "sha256_cert_fingerprints": [
+        "4D:8B:5F:00:35:51:14:FE:70:D8:72:AA:98:E2:82:22:E2:DA:0B:4F:E0:81:C5:A2:BA:25:25:E8:AF:A6:78:B7"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.homecoin",
+      "sha256_cert_fingerprints": [
+        "0A:DE:73:88:39:70:33:B7:F3:85:BF:8C:58:85:F3:3F:7E:51:0A:4B:AC:9E:6A:98:17:7B:DA:2E:D6:0C:A2:86"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.moodfuel",
+      "sha256_cert_fingerprints": [
+        "0D:9B:3C:80:DB:3C:6D:E9:2C:C0:20:0E:66:07:55:1C:3C:F8:1F:65:30:8A:73:57:2F:4B:CC:16:5F:DD:72:F8"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.nospendday",
+      "sha256_cert_fingerprints": [
+        "0A:BA:7C:1C:71:E1:B9:E8:E2:0B:00:2F:F6:5B:EA:3E:A2:58:2A:BB:28:7D:AE:42:1F:72:C9:2B:FF:8A:27:3C"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.petsym",
+      "sha256_cert_fingerprints": [
+        "4A:7E:10:C8:8E:3C:70:43:99:85:B0:CA:7C:D6:2A:E6:EE:51:AC:22:6E:7C:52:45:A8:AB:77:A4:63:A3:56:42"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.sitbreak",
+      "sha256_cert_fingerprints": [
+        "53:61:0B:B4:FE:A3:7B:BE:04:FB:16:C4:5D:8C:E2:7C:B3:5E:71:AB:35:08:1D:BE:83:E6:27:C9:6B:1E:B6:B0"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lifesyncth.wishpause",
+      "sha256_cert_fingerprints": [
+        "29:D4:B0:66:65:9A:BA:C1:BF:85:23:E7:24:56:D7:E5:9C:F8:FA:97:5A:A4:30:00:38:88:ED:A1:D3:56:27:FE"
+      ]
+    }
   }
 ]
