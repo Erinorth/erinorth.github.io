@@ -43,7 +43,7 @@
     <div id="th-section" class="lang-section active">
       <header>
         <h1>นโยบายความเป็นส่วนตัว — DawnLux</h1>
-        <p class="muted">วันที่อัพเดทล่าสุด: 4 พฤษภาคม 2569</p>
+        <p class="muted">วันที่อัพเดทล่าสุด: 10 ธันวาคม 2569</p>
       </header>
 
       <p>DawnLux ให้ความสำคัญกับความเป็นส่วนตัวของผู้ใช้งาน นโยบายนี้อธิบายว่าเราเก็บรวบรวม ใช้งาน และปกป้องข้อมูลส่วนบุคคลของคุณอย่างไร ตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA)</p>
@@ -56,10 +56,12 @@
         <li>บันทึกการเช็คอินรับแสงแดด: วันที่, ค่า lux, ระยะเวลา (วินาที), สถานะยืนยัน (verified)</li>
       </ul>
 
-      <h3>1.2 ข้อมูลที่เก็บโดย Light Sensor</h3>
+      <h3>1.2 ข้อมูลความสว่าง (Light Sensor และกล้อง)</h3>
       <ul>
         <li><strong>ค่าความสว่าง (lux):</strong> วัดจาก ambient light sensor ของโทรศัพท์ในขณะที่คุณกดเช็คอิน ค่านี้ถูกบันทึกเพื่อยืนยันว่าคุณอยู่กลางแจ้งจริง (≥ 1,000 lux)</li>
-        <li>ข้อมูล sensor ทั้งหมดประมวลผลบนอุปกรณ์ ไม่ส่งออกนอกเครื่องในแบบ real-time</li>
+        <li><strong>บน iPhone:</strong> iPhone ไม่มี API ให้แอปอ่าน light sensor ได้ DawnLux จึงประมาณค่าความสว่างจากค่าการรับแสง (exposure) ของกล้องหลัง แอปจะขอสิทธิ์ใช้กล้อง และเปิดกล้องเฉพาะขณะที่หน้าเช็คอินเปิดอยู่เท่านั้น แอปอ่านเพียงค่าการตั้งค่าการรับแสงของกล้องเพื่อคำนวณค่า lux ไม่มีการถ่ายรูปหรือวิดีโอ ไม่มีการบันทึกหรืออัปโหลดภาพใด ๆ สิ่งที่บันทึกคือค่า lux ตัวเลขเดียวเท่านั้น</li>
+        <li>คุณปฏิเสธหรือถอนสิทธิ์กล้องได้ทุกเมื่อในการตั้งค่าของ iPhone หากไม่อนุญาต แอปจะวัดค่าความสว่างบน iPhone ไม่ได้</li>
+        <li>ข้อมูล sensor และกล้องทั้งหมดประมวลผลบนอุปกรณ์ ไม่ส่งออกนอกเครื่องในแบบ real-time</li>
       </ul>
 
       <h3>1.3 โหมดผู้เยี่ยมชม (Guest mode)</h3>
@@ -116,7 +118,7 @@
     <div id="en-section" class="lang-section">
       <header>
         <h1>Privacy Policy — DawnLux</h1>
-        <p class="muted">Last Updated: May 4, 2026</p>
+        <p class="muted">Last Updated: December 10, 2026</p>
       </header>
 
       <p>DawnLux is committed to protecting your privacy. This policy explains how we collect, use, and safeguard your personal data in accordance with Thailand's Personal Data Protection Act (PDPA).</p>
@@ -129,10 +131,12 @@
         <li>Sunlight check-in records: date, lux value, duration (seconds), verified status</li>
       </ul>
 
-      <h3>1.2 Light Sensor Data</h3>
+      <h3>1.2 Light Level Data (Light Sensor and Camera)</h3>
       <ul>
         <li><strong>Ambient light level (lux):</strong> Measured from your phone's built-in light sensor when you tap Check-In. This value is recorded to verify you were actually outdoors (≥ 1,000 lux).</li>
-        <li>All sensor data is processed on-device. No raw sensor stream is transmitted to our servers.</li>
+        <li><strong>On iPhone:</strong> iOS does not let apps read the ambient light sensor, so DawnLux estimates the light level from the back camera's exposure. The app asks for camera permission and turns the camera on only while the check-in screen is open. It reads only the camera's exposure settings to calculate a lux value. No photos or video are taken, and no images are stored or uploaded; the only thing saved is the single lux number.</li>
+        <li>You can deny or withdraw camera access at any time in your iPhone Settings. Without it, DawnLux cannot measure light on iPhone.</li>
+        <li>All sensor and camera processing happens on-device. No raw sensor or camera stream is transmitted to our servers.</li>
       </ul>
 
       <h3>1.3 Guest Mode</h3>
